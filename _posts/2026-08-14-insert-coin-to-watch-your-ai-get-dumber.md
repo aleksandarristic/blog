@@ -13,6 +13,8 @@ tags:
   - "opinion"
 ---
 
+*This one's venting, not a position paper. Every few weeks a model update lands and the thing that worked fine yesterday forgets how to count, and I write about it while still annoyed instead of waiting until I've cooled off. It's not "AI is bad" — I use this stuff daily and most days it's genuinely great — it's "this specific week was bad," which is a different and much smaller complaint. Read it as a snapshot of a bad Tuesday, not a verdict.*
+
 > **PLAYER ONE READY**  
 > Model: same. Version: same. Effort: same.  
 > Intelligence: apparently a seasonal item.
