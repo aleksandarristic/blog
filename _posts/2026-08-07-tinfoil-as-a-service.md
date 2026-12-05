@@ -11,6 +11,8 @@ tags:
   - "opinion"
 ---
 
+*Satire. Filed under "lizard people," not "sworn testimony." Read accordingly.*
+
 Data centers use water. So... AI is drinking our water. But that water goes to the power stations? And the power stations feed the cities under the desert! Sweet Jesus, that's just: four steps; straight face; no wink at the end.
 
 Wake up! They're down there right now, air conditioned, sipping *your* aquifer through a fucking *plastic* straw while you argue about it on a screen they own.

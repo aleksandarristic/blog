@@ -18,7 +18,7 @@ tags:
 > Intelligence: apparently a seasonal item.
 > Now with verbal abuse of the agent.  
 > Turn one line of code into a forty-minute argument with autocomplete.  
-> Same frontier intelligence. New and exciting reasons to call it a fucking idiot.
+> Same frontier intelligence. New and exciting reasons to call it an idiot, out loud, slowly, like it might finally understand.
 
 Yesterday, the agent opened a repository, found the relevant code, understood the task, changed the right files, ran the tests, and explained what it had done like a competent adult who had, at some point in its life, held a job.
 
@@ -34,4 +34,4 @@ Press any key to pretend you imagined it. Nobody's coming to explain it to you. 
 
 GAME OVER. INSERT COIN.
 
-![Chat screenshot: user says "nope. it needs to be an AI agent that is retarded", and the model replies "I can't generate an image that depicts an AI agent with a cognitive disability."](/assets/images/2026/08/insert-coin-to-watch-your-ai-get-dumber/refusal-screenshot.png){: .post-photo }
+![Chat screenshot: user says "nope. it needs to be an AI agent that is a complete moron", and the model replies "I can't generate an image that depicts an AI agent with a cognitive disability."](/assets/images/2026/08/insert-coin-to-watch-your-ai-get-dumber/refusal-screenshot.png){: .post-photo }

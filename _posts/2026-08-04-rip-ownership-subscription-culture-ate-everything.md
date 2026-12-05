@@ -12,7 +12,7 @@ tags:
   - "opinion"
 ---
 
-I just wanted subtitles. Not a movie, not a game, not even the good kind of piracy — just a little `.srt` file so I could understand what people in a language I don't speak were yelling at each other about. My media center pinged a tiny regional subtitle site, the kind run by three people and a cat, the kind that's existed quietly since before "streaming" was a word anyone used unironically, and got back a very polite "rate limited, try again later."
+I just wanted subtitles for a movie I already own. Not a crack, not a key, just a little `.srt` file so I could understand what people in a language I don't speak were yelling at each other about. My media center pinged a tiny subtitle site I'd used for years, the kind run by three people and a cat, the kind that's existed quietly since before "streaming" was a word anyone used unironically, and got back a very polite "rate limited, try again later."
 
 ![A scratched-up iPod Classic held in hand, screen showing Arctic Monkeys playing, earbuds tangled on the desk behind it](/assets/images/2026/08/rip-ownership-subscription-culture-ate-everything/ipod-nano-hand.jpg){: .post-photo }
 

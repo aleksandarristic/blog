@@ -5,6 +5,8 @@ date: 2026-08-09 13:49:53 +0200
 tags: [rant, ai, vibe coding, agentic coding, lord of the rings, opinion, tech culture]
 ---
 
+*A parable about having too many side projects, not a wellness check. I'm fine. The repos are the ones in trouble.*
+
 Picture Saruman alone at the top of Orthanc, bent over a stone that has started answering back. He thinks he's doing research. He thinks he's still the one asking the questions. He's the last to know he isn't.
 
 He was supposed to be the wise one: chief of his order, head of the White Council, the wizard everyone deferred to because he'd read more, thought longer, seen further. Then he found a stone that showed him things. Night after night he told himself he was the one doing the looking, until the stone looked back and he became the thing it looked through.
